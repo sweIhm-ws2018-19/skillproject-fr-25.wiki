@@ -1,0 +1,1 @@
+Hier die Ausarbeitung von Aufgabe 5:
