@@ -9,17 +9,11 @@ Aufgabe 1:
 
 
 
-Aufgabe 2:
-
-![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/UML/Uebungsblatt2/UeAufgabe2.PNG)
-
-
-
 Aufgabe 3:
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/UML/Uebungsblatt2/Aufgabe%203.PNG)
 
-
+Aufgabe 4:
 
 Aufgabe 6:
 
