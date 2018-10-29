@@ -1,1 +1,1 @@
-d
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/UML/Uebungsblatt2/Aufgabe%206%20PNG.PNG)d
