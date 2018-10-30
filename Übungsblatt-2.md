@@ -6,6 +6,7 @@ Gruppe:Fr-25
 
 **Aufgabe 1:**
 Bearbeitet von Richard 
+
 Reviewer Paul Schröder
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/UML/Uebungsblatt2/UeAufgabe1.PNG)
@@ -14,6 +15,7 @@ Reviewer Paul Schröder
 
 **Aufgabe 3:**
 Bearbeitet von Paul Schröder
+
 Reviewer Richard
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/UML/Uebungsblatt2/Aufgabe%203.PNG)
@@ -22,6 +24,7 @@ Reviewer Richard
 
 **Aufgabe 4:**
 Bearbeitet von Julien Peuker
+
 Reviewer Klaus Riedl
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/UML/Uebungsblatt2/Aufgabe%204.png)
@@ -30,6 +33,7 @@ Reviewer Klaus Riedl
 
 **Aufgabe 6:**
 Bearbeitet von Klaus Riedl
+
 Reviewer Julien Peuker
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/UML/Uebungsblatt2/Aufgabe%206%20PNG.PNG)
@@ -38,6 +42,7 @@ Reviewer Julien Peuker
 
 **Aufgabe 7:**
 Bearbeitet von Richard
+
 Reviewer Paul Schröder
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/UML/Uebungsblatt2/UeAufgabe7.PNG)
@@ -46,6 +51,7 @@ Reviewer Paul Schröder
 
 **Aufgabe 8:**
 Bearbeitet von Julien Peuker
+
 Reviewer Klaus Riedl
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/UML/Uebungsblatt2/Aufgabe%208.png)
 
