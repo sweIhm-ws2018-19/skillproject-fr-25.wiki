@@ -6,7 +6,6 @@ Gruppe:Fr-25
 **Aufgabe 1:**
 
 Bearbeitet von: Richard Reik
-
 Reviewer Paul: Schröder
 
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/UML/Uebungsblatt2/UeAufgabe1.PNG)
