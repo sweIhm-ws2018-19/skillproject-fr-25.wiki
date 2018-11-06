@@ -1,4 +1,2 @@
-leer
+Hier sollen die Links stehen auf kommende Wiki Seiten:
 
-
-Hier steht nichts interessantes drinnen
