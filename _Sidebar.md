@@ -1,2 +1,5 @@
-Hier sollen die Links stehen auf kommende Wiki Seiten:
+[Train your Brain - Gehirnjogging Skill](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/wiki/Train-your-Brain---Gehirnjogging)
 
+[Übungsblatt 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/wiki/Übungsblatt-1---Lösungen)
+
+[Übungsblatt 2](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/wiki/Übungsblatt-2)
