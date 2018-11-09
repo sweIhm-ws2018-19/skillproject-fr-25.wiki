@@ -1,4 +1,15 @@
-### Systemidee
+## Systemidee
 
-**Kurzbeschreibung:**
-Anwendung für interaktives Training der geistigen Fähigkeiten durch: Nummern merken, Begriffe merken, Allgemeinwissen abfragen, Rechenaufgaben, rückwärts zählen. Dadurch soll sowohl sinnvoller Kontext vermittelt, als auch die geistige Fitness verbessert werden. Egal ob alleine oder in der Gruppe als Spiel.
+### Beschreibung
+Anwendung für interaktives Training der geistigen Fähigkeiten.
+
+### Ziel
+Mit dem Skill soll sowohl sinnvoller Kontext vermittelt, als auch die geistige Fitness verbessert werden. 
+
+### Hauptanforderungen
+* Nummern merken
+* Begriffe merken
+* Allgemeinwissen abfragen
+* Rechenaufgaben
+* rückwärts zählen
+* Single-/Multiplayer
