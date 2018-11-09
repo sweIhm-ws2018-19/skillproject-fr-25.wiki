@@ -13,3 +13,5 @@ Mit dem Skill soll sowohl sinnvoller Kontext vermittelt, als auch die geistige F
 * Rechenaufgaben
 * rückwärts zählen
 * Single-/Multiplayer
+
+mögliche Abgabe: 14.12.18
