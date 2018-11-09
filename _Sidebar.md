@@ -3,7 +3,7 @@
 ## [Train your Brain - Gehirnjogging Skill](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/wiki/Train-your-Brain---Gehirnjogging)
 * [Anwendungsfalldiagramm und Anwendungsfallbeschreibung](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/wiki/Anwendungsfalldiagramm-und-Anwendungsfallbeschreibung)
 * [Skill Prototyp](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/wiki/Skill-Prototyp)
-* Fachklassenmodell
+* [Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/wiki/Fachklassenmodell)
 
 ## Übungsblätter
 * [Übungsblatt 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/wiki/Übungsblatt-1---Lösungen)
