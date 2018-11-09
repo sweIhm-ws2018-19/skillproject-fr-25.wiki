@@ -1,7 +1,6 @@
 # [Home](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/wiki)
 
-## Train your Brain - Gehirnjogging Skill
-* [Systemidee](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/wiki/Train-your-Brain---Gehirnjogging)
+## [Train your Brain - Gehirnjogging Skill](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/wiki/Train-your-Brain---Gehirnjogging)
 * Anwendungsfalldiagramm und Anwendungsfallbeschreibung
 * Skill Prototyp
 * Fachklassenmodell
