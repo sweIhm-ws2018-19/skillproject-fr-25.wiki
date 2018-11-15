@@ -1,7 +1,6 @@
 --
 
 _**### Skill Prototyp (erstellt mit getstoryline)**_
-***
 
 
 
