@@ -22,7 +22,8 @@ Wird der Skill gestartet und nicht sofort vom User Beendet, hat er die Möglichk
 Zu jedem Zeitpunkt kann jeder Spieler den Punktestand abfragen, oder das spiel Pausieren. Sollte eine Frage unklar sein, können die Spieler eine Hilfe anfordern, die ihnen ggf. die Spielregeln neu erklärt.
 
 #### Ende des Spiels
-Einzelspieler:
+-Einzelspieler:
+
 
 
 
