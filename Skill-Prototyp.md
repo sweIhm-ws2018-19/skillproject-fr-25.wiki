@@ -23,8 +23,12 @@ Zu jedem Zeitpunkt kann jeder Spieler den Punktestand abfragen, oder das spiel P
 
 #### Ende des Spiels
 -Einzelspieler:
+ Hier wird dem Spieler sein Punktestand präsentiert, damit er sie mit seinen vorherigen Leistungen 
+ vergleichen kann.
+
+-Mehrspieler:
+ Hier wird neben dem Punktestand auch der Gewinner bekanngegeben und damit eine kleine "Siegerehrung" 
 
 
 
-
-Zum Schluss kann das Programm beendet werden oder aber eine Neue Runde gestartet werden.
+Abschließend kann das Programm beendet werden oder eine Neue Runde gestartet werden.
