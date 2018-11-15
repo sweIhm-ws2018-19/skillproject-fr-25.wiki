@@ -1,6 +1,6 @@
 ---
 
-### ### ** Anwendungsfälle und  Anwendungsfalldiagramm**
+### Anwendungsfälle und  Anwendungsfalldiagramm
 ***
 
 
@@ -9,7 +9,7 @@
 
 
 
-**### Anwendungsfallbeschreibungen**
+## Anwendungsfallbeschreibungen
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/UML/Sprint0/Anwendungsfallbeschreibungen-1.png)
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/UML/Sprint0/Anwendungsfallbeschreibungen-2.png)
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/UML/Sprint0/Anwendungsfallbeschreibungen-3.png)
