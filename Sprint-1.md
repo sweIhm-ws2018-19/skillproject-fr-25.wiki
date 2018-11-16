@@ -1,1 +1,22 @@
-abc
+User Stories:
+
+1. Begrüßung:
+- starte Skill durch einen festgelegten Satz
+- Alexa bestätigt den Start durch einen festgelegten Satz
+
+2. Hilfe:
+- nach Start des Skills sagt und Alexa dass wir nach Hilfe fragen oder ein Spiel starten können
+- Hilfe erklärt kurz den Skill
+
+3. Spielmodi
+- nur ein Modi implementieren; kurzer Durchlauf
+
+4. Sound nach Antwort
+- nur wenn Zeit dafür ist
+- Ton bei richtiger und falscher Antwort
+
+5. Spielende
+- Alexa verkündet dass das Spiel vorbei ist
+
+6. Verabschiedung
+- Alexa verabschiedet sich und beendet den Skill
