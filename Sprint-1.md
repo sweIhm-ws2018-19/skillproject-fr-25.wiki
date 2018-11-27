@@ -1,4 +1,12 @@
-User Stories:
+### **Sprintziel :**
+
+Unser Ziel für Sprint 1 ist das wir einen lauffähigen Skill haben der den Grundablauf (Start, Begrüßen, Hilfe, Stop) drauf hat, sowie eine Frage Stellt und dann überprüft ob die gegebene Antwort richtig oder falsch ist.
+
+
+
+
+
+### **User Stories:**
 
 1. Begrüßung:
 - starte Skill durch einen festgelegten Satz
