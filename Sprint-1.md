@@ -28,3 +28,6 @@ Unser Ziel für Sprint 1 ist das wir einen lauffähigen Skill haben der den Grun
 
 6. Verabschiedung
 - Alexa verabschiedet sich und beendet den Skill
+
+
+![Alt-Text](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/UML/Sprint0/Anwendungsfallbeschreibungen-1.png)
