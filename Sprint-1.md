@@ -29,5 +29,6 @@ Unser Ziel für Sprint 1 ist das wir einen lauffähigen Skill haben der den Grun
 6. Verabschiedung
 - Alexa verabschiedet sich und beendet den Skill
 
-Hier eine Vereinfachte UML Darstellung der Vorgehensweise unseres Skills.
+
+#Hier eine Vereinfachte UML Darstellung der Vorgehensweise unseres Skills:
 ![Alt-Text](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/UML/Sprint0/AnwendungsfallDiagramm.PNG)
