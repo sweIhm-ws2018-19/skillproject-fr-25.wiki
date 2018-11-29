@@ -6,6 +6,7 @@
 * [Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/wiki/Fachklassenmodell)
 
 ### [Sprint 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/wiki/Sprint-1)
+* [Sequenzdiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/wiki/Sequenzdiagramm)
 
 ## Übungsblätter
 * [Übungsblatt 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/wiki/Übungsblatt-1---Lösungen)
