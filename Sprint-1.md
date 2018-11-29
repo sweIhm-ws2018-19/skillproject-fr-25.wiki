@@ -31,6 +31,7 @@ Unser Ziel für Sprint 1 ist das wir einen lauffähigen Skill haben der den Grun
 
 <br>
 <br>
+
 #### Hier eine Vereinfachte UML Darstellung der Vorgehensweise unseres Skills:
 --------------------
 
