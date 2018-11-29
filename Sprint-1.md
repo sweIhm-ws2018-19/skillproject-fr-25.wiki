@@ -7,7 +7,7 @@ Unser Ziel für Sprint 1 ist das wir einen lauffähigen Skill haben der den Grun
 
 
 ### **User Stories:**
-
+--------------------
 1. Begrüßung:
 - starte Skill durch einen festgelegten Satz
 - Alexa bestätigt den Start durch einen festgelegten Satz
@@ -31,4 +31,5 @@ Unser Ziel für Sprint 1 ist das wir einen lauffähigen Skill haben der den Grun
 
 
 #### Hier eine Vereinfachte UML Darstellung der Vorgehensweise unseres Skills:
+--------------------
 ![Alt-Text](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/UML/Sprint0/AnwendungsfallDiagramm.PNG)
