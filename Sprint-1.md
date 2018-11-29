@@ -35,4 +35,4 @@ Unser Ziel für Sprint 1 ist das wir einen lauffähigen Skill haben der den Grun
 #### Hier eine Vereinfachte UML Darstellung der Vorgehensweise unseres Skills:
 --------------------
 
-![Alt-Text](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/UML/Sprint0/AnwendungsfallDiagramm.PNG)
+![Alt-Text](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/UML/Sprint0/AnwendungsFll.PNG)
