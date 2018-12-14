@@ -23,4 +23,4 @@ Unser Ziel für Sprint 2 ist das wir einen lauffähigen Skill haben der neben de
 <br>
 
 #### Hier eine Vereinfachte UML Darstellung der Vorgehensweise unseres Skills:
-![https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/Sprint2/Diagramm.PNG](UML)
+![Alt-Text](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/Sprint2/Diagramm.PNG)
