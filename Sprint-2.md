@@ -16,7 +16,7 @@ Unser Ziel für Sprint 2 ist das wir einen lauffähigen Skill haben der neben de
 - Ergänzung des Spielendes mit Score und Fragen Counter
 - Alexa verkündet wie Viele Fragen gestellt wurden und wie viele davon Richtig beantwortet wurden
 
-
+3. Allgemeine Fehler Beheben
 
 <br>
 <br>
