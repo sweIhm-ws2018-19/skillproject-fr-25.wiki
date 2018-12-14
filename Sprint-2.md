@@ -18,6 +18,7 @@ Unser Ziel für Sprint 2 ist das wir einen lauffähigen Skill haben der neben de
 
 3. Bugs beheben
 
+
 <br>
 <br>
 
