@@ -25,4 +25,5 @@ Unser Ziel für Sprint 2 ist das wir einen lauffähigen Skill haben der neben de
 #### Hier eine Vereinfachte UML Darstellung der Vorgehensweise unseres Skills:
 ![Alt-Text](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/Sprint2/Diagramm.PNG)
 
+#### Powerpoint-Datei
 [Präsentation der FK14](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/3%20Minuten%20Präse%20KF%20Digitales%20Marketing.pptx)
