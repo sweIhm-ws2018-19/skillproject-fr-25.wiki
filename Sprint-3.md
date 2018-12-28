@@ -1,6 +1,13 @@
-Sprintziel :
+### **Sprintziel :**
+--------------------
+Unser Ziel für Sprint 3 ist das Hinzufügen des Multiplayers für bis zu 3 Spieler.
+Weiterhin soll es nicht mehr möglich sein den Skill durch eine unvorhergesehene Eingabe zum Absturz zu bringen.
+Dazu soll unter anderem der FallbackHandler optimiert werden und ein Yes/No Handler eingebaut werden.
+Ein weiteres Ziel ist es, im Spielverlauf eine Pause einlegen zu können und dann an der gleichen Stelle das Spiel fortsetzen zu können. Außerdem soll das Repository aufgeräumt, UML Diagramme angefertigt
+und der Code verbessert werden
 
 
-User Stories:
+### **User Stories:**
+--------------------
 
 
