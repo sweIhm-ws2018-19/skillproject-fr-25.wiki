@@ -11,3 +11,6 @@ und der Code verbessert werden
 --------------------
 
 
+#### Fachklassen Diagramm
+
+#### Ablaufdiagramm
