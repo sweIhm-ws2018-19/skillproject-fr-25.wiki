@@ -14,3 +14,7 @@ und der Code verbessert werden
 #### Fachklassen Diagramm
 
 #### Ablaufdiagramm
+
+#### Anwendungsfalldiagramm
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/Sprint3/AnwendungsfalldiagrammNeu.png)
+[XML Diagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/Sprint3/AnwendungsfalldiagrammNeu.xml)
