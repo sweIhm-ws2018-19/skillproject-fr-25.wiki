@@ -7,7 +7,7 @@ Ein weiteres Ziel ist es, im Spielverlauf eine Pause einlegen zu können und dan
 und der Code verbessert werden
 
 
-### **User Stories:**
+
 --------------------
 
 
