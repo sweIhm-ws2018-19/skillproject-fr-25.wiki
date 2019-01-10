@@ -14,6 +14,11 @@ und der Code verbessert werden
 #### Fachklassen Diagramm
 
 #### Ablaufdiagramm
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/Sprint3/Aktivitatsdiagramm_Regeln.png)
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/Sprint3/Aktivit%C3%A4tsdiagramm_Einstellung.png)
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/Sprint3/Aktivit%C3%A4tsdiagramm_Pause.png)
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/Sprint3/Aktivit%C3%A4tsdiagramm_Quiz.png)
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/Sprint3/Aktivit%C3%A4tsdiagramm_spielende.png)
 
 #### Anwendungsfalldiagramm
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/Sprint3/AnwendungsfalldiagrammNeu.png)
