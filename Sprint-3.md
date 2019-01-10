@@ -12,10 +12,11 @@ und der Code verbessert werden
 
 
 #### Fachklassen Diagramm
-![]()
-![]()
-![]()
-![]()
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/Sprint3/Uml1.PNG)
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/Sprint3/Uml2.PNG)
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/Sprint3/Uml3.PNG)
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/Sprint3/Uml4.PNG)
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/Sprint3/Uml5.PNG)
 #### Ablaufdiagramm
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/Sprint3/Aktivitatsdiagramm_Regeln.png)
 ![](https://github.com/sweIhm-ws2018-19/skillproject-fr-25/blob/master/Sprint3/Aktivit%C3%A4tsdiagramm_Einstellung.png)
